@@ -1,0 +1,22 @@
+{
+  "name": "Regal Spa Bangalore",
+  "short_name": "Regal Spa",
+  "description": "Luxury Spa & Massage in Banaswadi, Bangalore",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e9b832",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/logo/Regal Spa BANGALORE  logo .png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo/Regal Spa BANGALORE  logo .png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
